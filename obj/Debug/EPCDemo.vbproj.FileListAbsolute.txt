@@ -1,0 +1,82 @@
+D:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\¹¤³Ì1.NET\obj\Debug\EPCDemo.vbproj.GenerateResource.Cache
+D:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\¹¤³Ì1.NET\bin\RFID.exe
+D:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\¹¤³Ì1.NET\bin\RFID2.exe
+D:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\¹¤³Ì1.NET\bin\RFID2.pdb
+D:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\¹¤³Ì1.NET\bin\RFID2.xml
+D:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\¹¤³Ì1.NET\obj\Debug\RFID2.Form1.resources
+D:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\¹¤³Ì1.NET\obj\Debug\RFID2.exe
+D:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\¹¤³Ì1.NET\obj\Debug\RFID2.xml
+D:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\¹¤³Ì1.NET\obj\Debug\RFID2.pdb
+D:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\EPCDemo.vbproj.GenerateResource.Cache
+J:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\EPCDemo.vbproj.GenerateResource.Cache
+H:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\bin\RFID.exe
+H:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\bin\RFID.pdb
+H:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\bin\RFID.xml
+H:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\ResolveAssemblyReference.cache
+H:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\EPCDemo.vbproj.GenerateResource.Cache
+H:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\RFID.exe
+H:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\RFID.xml
+H:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\RFID.pdb
+J:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\RFID.exe
+J:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\RFID.xml
+J:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\RFID.pdb
+J:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\bin\RFID.exe
+J:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\bin\RFID.pdb
+J:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\bin\RFID.xml
+J:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\RFID.Form1.resources
+G:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\RFID.exe
+G:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\RFID.xml
+G:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\RFID.pdb
+G:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\ResolveAssemblyReference.cache
+G:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\RFID.frmDataView.resources
+G:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\RFID.frmMain.resources
+G:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\RFID.frmNewData.resources
+G:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\EPCDemo.vbproj.GenerateResource.Cache
+G:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\bin\RFID.exe
+G:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\bin\RFID.pdb
+G:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\bin\RFID.xml
+H:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\RFID.frmAbsensi.resources
+H:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\RFID.frmDataView.resources
+H:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\RFID.frmMain.resources
+H:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\RFID.frmNewData.resources
+H:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\RFID.Resources.resources
+D:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\RFID.exe
+D:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\RFID.xml
+D:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\RFID.pdb
+D:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\ResolveAssemblyReference.cache
+D:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\RFID.frmAbsensi.resources
+D:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\RFID.frmDataView.resources
+D:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\RFID.frmMain.resources
+D:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\RFID.frmNewData.resources
+D:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\obj\Debug\RFID.Resources.resources
+D:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\bin\RFID.exe
+D:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\bin\RFID.pdb
+D:\CD RFID\CD ACM812A & ACM801A Demo Software & SDK\EPCSDK_and_SampleCode\Sample_UseEPCSDKVB\VB.NET\bin\RFID.xml
+E:\RFID VB.NET Resource\obj\Debug\RFID.exe
+E:\RFID VB.NET Resource\obj\Debug\RFID.xml
+E:\RFID VB.NET Resource\obj\Debug\RFID.pdb
+E:\RFID VB.NET Resource\bin\RFID.exe
+E:\RFID VB.NET Resource\bin\RFID.pdb
+E:\RFID VB.NET Resource\bin\RFID.xml
+E:\RFID VB.NET Resource\obj\Debug\ResolveAssemblyReference.cache
+E:\RFID VB.NET Resource\obj\Debug\RFID.frmAbsensi.resources
+E:\RFID VB.NET Resource\obj\Debug\RFID.frmDataView.resources
+E:\RFID VB.NET Resource\obj\Debug\RFID.frmMain.resources
+E:\RFID VB.NET Resource\obj\Debug\RFID.frmNewData.resources
+E:\RFID VB.NET Resource\obj\Debug\RFID.Resources.resources
+E:\RFID VB.NET Resource\obj\Debug\EPCDemo.vbproj.GenerateResource.Cache
+C:\Users\Roni\Downloads\RFID-VB.NET-Resource\RFID VB.NET Resource\obj\Debug\RFID.exe
+C:\Users\Roni\Downloads\RFID-VB.NET-Resource\RFID VB.NET Resource\obj\Debug\RFID.xml
+C:\Users\Roni\Downloads\RFID-VB.NET-Resource\RFID VB.NET Resource\obj\Debug\RFID.pdb
+C:\Users\Roni\Downloads\RFID-VB.NET-Resource\RFID VB.NET Resource\bin\RFID.exe
+C:\Users\Roni\Downloads\RFID-VB.NET-Resource\RFID VB.NET Resource\bin\RFID.pdb
+C:\Users\Roni\Downloads\RFID-VB.NET-Resource\RFID VB.NET Resource\bin\RFID.xml
+C:\Users\Roni\Downloads\RFID-VB.NET-Resource\RFID VB.NET Resource\obj\Debug\RFID.frmAbsensi.resources
+C:\Users\Roni\Downloads\RFID-VB.NET-Resource\RFID VB.NET Resource\obj\Debug\RFID.frmDataView.resources
+C:\Users\Roni\Downloads\RFID-VB.NET-Resource\RFID VB.NET Resource\obj\Debug\RFID.frmMain.resources
+C:\Users\Roni\Downloads\RFID-VB.NET-Resource\RFID VB.NET Resource\obj\Debug\RFID.frmNewData.resources
+C:\Users\Roni\Downloads\RFID-VB.NET-Resource\RFID VB.NET Resource\obj\Debug\RFID.Resources.resources
+C:\Users\Roni\Downloads\RFID-VB.NET-Resource\RFID VB.NET Resource\obj\Debug\EPCDemo.vbproj.GenerateResource.Cache
+D:\Proposal Penelitian\IRA\Skripsi\RFID-VB.NET-Resource\RFID VB.NET Resource\obj\Debug\RFID.exe
+D:\Proposal Penelitian\IRA\Skripsi\RFID-VB.NET-Resource\RFID VB.NET Resource\obj\Debug\RFID.xml
+D:\Proposal Penelitian\IRA\Skripsi\RFID-VB.NET-Resource\RFID VB.NET Resource\obj\Debug\RFID.pdb
